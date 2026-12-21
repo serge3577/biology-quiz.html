@@ -240,5 +240,17 @@
         resultDiv.innerHTML = `🏆 Perfect! You got all ${total} questions correct!`;
       } else if (score >= 9) {
         resultDiv.className = "good";
-        resultDiv.innerHTML = `Well done! You scored ${score} out of \( {total} ( \){percentage}%).`;
+        resultDiv.innerHTML = `Well done! You scored ${score} out of ${total} (${percentage}%).`;
       } else if (score >= 6) {
+        resultDiv.className = "medium";
+        resultDiv.innerHTML = `Good effort! You scored ${score} out of ${total} (${percentage}%).`;
+      } else {
+        resultDiv.className = "bad";
+        resultDiv.innerHTML = `Keep practicing! You scored ${score} out of ${total} (${percentage}%).`;
+      }
+
+      resultDiv.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  </script>
+</body>
+</html>
